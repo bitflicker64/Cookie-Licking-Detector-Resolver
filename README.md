@@ -1,0 +1,1 @@
+# Cookie-Licking-Detector-Resolver
